@@ -1,8 +1,47 @@
-# React + Vite
+# 🩺 DoctorNext – Doctor Appointment Booking Platform (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**DoctorNext** is a responsive and user-friendly frontend for a **Doctor Appointment Booking System** built using **React.js**. The application provides separate interfaces for **Patients, Doctors, and Admins**, enabling easy appointment management and healthcare interaction.
 
-Currently, two official plugins are available:
+## 🚀 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* React.js
+* React Router
+* Axios
+* Context API
+* State Management
+* Modern UI Styling
+
+## 👥 Features
+
+### Patient
+
+* Register & Login
+* Browse Doctors
+* Book Appointments
+* Manage Scheduled Appointments
+* Update Profile
+
+### Doctor
+
+* Doctor Login
+* View Appointments
+* Manage Schedule
+* Profile Management
+
+### Admin
+
+* Admin Dashboard
+* Manage Doctors
+* View Appointments
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/your-username/doctornext-frontend.git
+cd doctornext-frontend
+npm install
+npm run dev
+```
+
+
+⭐ If you like this project, consider giving it a star.
